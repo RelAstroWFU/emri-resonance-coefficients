@@ -1,0 +1,10 @@
+{
+  "upload_type": "software",
+  "title": "TeukResCoeffs: phase-dependent gravitational-wave fluxes and resonance coefficients for extreme-mass-ratio inspirals around Kerr black holes",
+  "version": "v1.0",
+  "creators": [
+    {"name": "Levati, Edoardo"},
+    {"name": "Keeble, Lennox S."},
+    {"name": "C\u00e1rdenas-Avenda\u00f1o, Alejandro"}
+  ]
+}

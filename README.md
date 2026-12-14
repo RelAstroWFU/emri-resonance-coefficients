@@ -14,7 +14,7 @@ This repository contains the code used in
 |---|---|
 | `TeukResCoeffs.py` | The code. Run it from the command line with a CSV file of orbits as input (Section 3). |
 | `Orbit.csv` | Input file for the worked example: the 3:2 resonance with $`a = 0.9`$, $`e = 0.3`$, $`\theta_{\min} = 70^\circ`$ (Fig. 1 and Table III of the paper). |
-| `Example.ipynb` | A worked example for the orbit in `Orbit.csv`. It runs the code, finds the resonant $`p`$, explains the definition of the resonance coefficients (Eq. 42), checks the convergence of the mode sums (Eq. B1), checks the number of cycles of the coefficients in $`\chi_0`$ and $`q_{\theta 0}`$ (Eqs. 45–46), plots the map $`q_{\theta 0}(\chi_0)`$, and computes the harmonic content of the resonance coefficients. |
+| `Example.ipynb` | A worked example for the orbit in `Orbit.csv`. It runs the code, finds the resonant $`p`$, explains the definition of the resonance coefficients (Eq. 42), checks the convergence of the mode sums (Eq. B1), checks the number of cycles of the coefficients in $`\chi_0`$ and $`q_{\theta 0}`$ (Eqs. 45–46), and computes the harmonic content of the resonance coefficients. |
 | `LICENSE` | The text of the GNU General Public License, version 3 (Section 8). |
 
 ---
@@ -53,8 +53,8 @@ For one orbit, specified by the black-hole spin $`a`$, the eccentricity $`e`$, t
 Run the setup commands in the directory containing `TeukResCoeffs.py`, `Orbit.csv`, and `Example.ipynb`. Once the GitHub repository is public, you can get a copy with these commands.
 
 ```bash
-git clone https://github.com/RelAstroWFU/EMRI-TeukResCoeffs.git
-cd EMRI-TeukResCoeffs
+git clone https://github.com/RelAstroWFU/emri-resonance-coefficients.git
+cd emri-resonance-coefficients
 ```
 
 ### Option A: pip in a virtual environment
@@ -103,7 +103,7 @@ Run the cells in order. The notebook reads `Orbit.csv`, runs the code, and then 
 python TeukResCoeffs.py --input Orbit.csv
 ```
 
-Both workflows use `Orbit.csv`, which sets `target_fractional_accuracy = 1e-5` and `nworkers = 16`. Edit `nworkers` in `Orbit.csv` to suit your machine.
+Both workflows use `Orbit.csv`, which sets `target_fractional_accuracy = 1e-5` and `nworkers = 32`. Edit `nworkers` in `Orbit.csv` to suit your machine.
 
 ### 3.1 Example
 
@@ -242,4 +242,4 @@ This program is free software: you can redistribute it and/or modify it under th
 
 ## 9. Contact
 
-Edoardo Levati (levae25@wfu.edu), Department of Physics, Wake Forest University. Once the repository is public, you can also open a [GitHub issue](https://github.com/RelAstroWFU/EMRI-TeukResCoeffs/issues).
+Edoardo Levati (levae25@wfu.edu), Department of Physics, Wake Forest University. You can also open a [GitHub issue](https://github.com/RelAstroWFU/emri-resonance-coefficients/issues).
